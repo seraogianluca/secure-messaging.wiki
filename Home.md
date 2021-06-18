@@ -21,17 +21,12 @@ Secure messaging is a chatting application developed for the Foundations of Cybe
 * All session messages must be encrypted, authenticated and protected against replay attacks.
 
 ## Design choices
-The messages between client and server are exchanged through TCP to offer reliable communication. All the messages are exchanged through the server. 
+* The messages between client and server are exchanged through TCP to offer reliable communication. All the messages are exchanged through the server. 
 
-The session key exchange is performed using **Ephemeral Diffie-Hellman** to ensure perfect forward secrecy.
+* The session key exchange is performed using **Ephemeral Diffie-Hellman** to ensure perfect forward secrecy.
 
-The sessions are encrypted and authenticated using authenticated encryption with **AES-GCM**. A counter is used to protect the messages against replay attacks.
+* The sessions are encrypted and authenticated using authenticated encryption with **AES-GCM**. A counter is used to protect the messages against replay attacks.
 
-## Chat
-The chat is **back and forth**: the first who can send a message is the one who sent the request to talk, in our example is the client A. Client B waits for a message from client A and, only after receiving it, it can reply.
+* The chat is **back and forth**: the first who can send a message is the one who sent the request to talk. Who receives the request to talk waits for a message, and only after receiving it, it can reply.
 
-# Miscellanea
-
-- The communications are performed using TCP to guarantee its reliability.
-- Each client can open a chat at a time. The server allows at most ten users online. It keeps a structure for the online users and a structure for the active chats.
-- A user in an active chat can close the communication by typing "!deh". In this case, the server will forward the message to the other side and removes the chat from the active ones.
+* A user in an active chat can close the communication by typing "!deh". In this case, the server will forward the message to the other side and removes the chat from the active ones.
