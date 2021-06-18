@@ -15,6 +15,7 @@ Secure messaging is a chatting application developed for the Foundations of Cybe
 * After a "request to talk" is accepted, the server sends both clients the public key of the other client. Before starting the chat, the clients must negotiate a symmetric session key.
 * When a chat starts, the clients cannot start another chat (1 chat active at a time).
 * When a client wants to stop chatting, it shall log-off from the server.
+* The server acts as an intermediary for the message exchanged.
 
 ### Security requirements
 * The symmetric keys negotiations must provide Perfect Forward Secrecy.
