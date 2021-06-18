@@ -33,4 +33,4 @@ Secure messaging is a chatting application developed for the Foundations of Cybe
 
 * Each message can be at most `MAX_MESSAGE_SIZE` characters. This limit is defined in `symbols.h`.
 
-* The plaintexts have a recursive structure: `|OPCODE|CONTENT1_LENGTH|CONTENT1|CONTENT2_LENGTH|CONTENT2`.
+* The plaintexts have a recursive structure: `|OPCODE|CONTENT1_LENGTH|CONTENT1|CONTENT2_LENGTH|CONTENT2|...|`.
