@@ -13,14 +13,20 @@ The messages are exchanged between two clients through the server, which acts as
 ---------------
 
 // Message M2
--------------------------------
-|IV|encrypted_key|cert_s|nc|ns|
--------------------------------
+------------------------------------------
+|0|cert|g^b mod b|ns|<0|g^b mod b|nc>
+------------------------------------------
 
 // Message M3
--------------------------------
-|IV|encrypted_key|H(H(psw),ns)|
--------------------------------
+------------------------------------------
+|0|g^a mod b|<0|g^a mod b| ns>
+------------------------------------------
+
+// Message M4
+---------------------------------
+|0|IV|encrypted_key|user list...|
+---------------------------------
+
 ```
 
 ## Client-Server session key establishment
