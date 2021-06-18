@@ -7,8 +7,8 @@ Secure messaging is a chatting application developed for the Foundations of Cybe
 * After authentication,  the client and the server must negotiate a symmetric session key.
 * After the log-in, a user can see other available users logged to the server.
 * The server is “honest-but-curious”:
-* * It will not communicate false public keys on purpose. When the server communicates the public key of the user “Alice”, the receiving client trusts that the server has given it the Alice’s public key.
-* * It would try to understand the content of the communications between clients, we need to avoid this happen.
+  * It will not communicate false public keys on purpose. When the server communicates the public key of the user “Alice”, the receiving client trusts that the server has given it the Alice’s public key.
+  * It would try to understand the content of the communications between clients, we need to avoid this happen.
 
 ### Chat requirements
 * A user can send a "request to talk" message to another user. The user who receives the "request to talk" can either accept or refuse. If the request is accepted, the users chat through the server using an end-to-end encrypted and authenticated communication.
