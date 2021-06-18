@@ -30,3 +30,7 @@ Secure messaging is a chatting application developed for the Foundations of Cybe
 * The chat is **back and forth**: the first who can send a message is the one who sent the request to talk. Who receives the request to talk waits for a message, and only after receiving it, it can reply.
 
 * A user in an active chat can close the communication by typing "!deh". In this case, the server will forward the message to the other side and removes the chat from the active ones.
+
+* Each message can be at most `MAX_MESSAGE_SIZE` characters. This limit is defined in `symbols.h`.
+
+* The plaintexts have a recursive structure: `|OPCODE|CONTENT1_LENGTH|CONTENT1|CONTENT2_LENGTH|CONTENT2`.
